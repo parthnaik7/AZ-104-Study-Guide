@@ -96,10 +96,10 @@ graph TD
 
 | Role | Read | Create/Modify | Delete | Manage IAM Access |
 | :--- | :---: | :---: | :---: | :---: |
-| **Owner** | ✅ | YES | ✅ | YES |
-| **Contributor** | ✅ | YES | ✅ | ❌ |
-| **Reader** | ✅ | ❌ | NO | ❌ |
-| **User Access Administrator** | ✅ | ❌ | NO | ✅ |
+| **Owner** | ✅ | ✅ | ✅ | ✅ |
+| **Contributor** | ✅ | ✅ | ✅ | ❌ |
+| **Reader** | ✅ | ❌ | ❌ | ❌ |
+| **User Access Administrator** | ✅ | ❌ | ❌ | ✅ |
 
 > [!WARNING]
 > **Exam Gotcha:** A **Contributor** can create and modify resources but **cannot** grant access to others. Only **Owner** or **User Access Administrator** can manage role assignments.
