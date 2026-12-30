@@ -22,14 +22,14 @@ Microsoft Entra ID is Azure's cloud-based Identity and Access Management (IAM) s
 
 | Feature | Free | P1 | P2 |
 | :--- | :---: | :---: | :---: |
-| Basic SSO (up to 10 apps) | ✅ | YES | ✅ |
-| MFA (via Security Defaults) | ✅ | YES | ✅ |
-| **Conditional Access Policies** | ❌ | ✅ | YES |
-| **SSPR with on-prem writeback** | ❌ | ✅ | YES |
-| **Group-based Licensing** | ❌ | ✅ | YES |
-| **Identity Protection (risk-based)** | ❌ | NO | ✅ |
-| **Privileged Identity Management (PIM)** | ❌ | NO | ✅ |
-| **Access Reviews** | ❌ | NO | ✅ |
+| Basic SSO (up to 10 apps) | ✅ | ✅ | ✅ |
+| MFA (via Security Defaults) | ✅ | ✅ | ✅ |
+| **Conditional Access Policies** | ❌ | ✅ | ✅ |
+| **SSPR with on-prem writeback** | ❌ | ✅ | ✅ |
+| **Group-based Licensing** | ❌ | ✅ | ✅ |
+| **Identity Protection (risk-based)** | ❌ | ❌ | ✅ |
+| **Privileged Identity Management (PIM)** | ❌ | ❌ | ✅ |
+| **Access Reviews** | ❌ | ❌ | ✅ |
 
 > [!WARNING]
 > **Exam Gotcha:** Enforcing MFA *only when users log in from unknown locations* requires **Conditional Access (Entra P1)**. Security Defaults apply MFA broadly to everyone and cannot be scoped.
